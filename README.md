@@ -1,17 +1,14 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Shravan Sadalgekar - Java Backend and Full Stack Developer" width="100%" />
+<img src="./assets/banner.svg" alt="Shravan Sadalgekar, Java Backend and Full Stack Developer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Shravan+%F0%9F%91%8B;Java+Backend+Developer;Spring+Boot+%7C+Full+Stack+Developer;React+%7C+TypeScript+%7C+FastAPI" alt="Typing SVG" />
+<br/>
 
-<h3>Building scalable backend systems, secure REST APIs, and production-ready applications using Java, Spring Boot, React, and React Native.</h3>
+[**🔗 LinkedIn**](https://www.linkedin.com/in/shravansadalgekar) &nbsp;·&nbsp; [**🧩 LeetCode**](https://leetcode.com/u/sadalgekarsm/) &nbsp;·&nbsp; [**📧 Email**](mailto:shravansadalgekar21105@gmail.com) &nbsp;·&nbsp; [**💻 GitHub**](https://github.com/Shravan21105)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shravansadalgekar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravansadalgekar)
-[![LeetCode](https://img.shields.io/badge/LeetCode-sadalgekarsm-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/sadalgekarsm/)
-[![Email](https://img.shields.io/badge/Email-contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shravansadalgekar21105@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Shravan21105-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravan21105)
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Shravan21105&label=Profile+Views&color=58A6FF&style=flat-square" alt="profile views" />
+<img src="./assets/highlights.svg" alt="Highlights: 94.87% VGG16 test accuracy, under 220 ms inference, 26 backend tests passing, 5 featured projects" width="100%" />
 
 </div>
 
@@ -53,22 +50,8 @@ My core focus is backend engineering, full-stack development, and building robus
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=java,python,ts,js,html,css&perline=6" alt="Languages" />
-
-**Backend & Database**<br/>
-<img src="https://skillicons.dev/icons?i=spring,hibernate,fastapi,mysql,postgres,firebase&perline=6" alt="Backend and Database" />
-
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite&perline=6" alt="Frontend" />
-
-**Tools, Cloud & Workflow**<br/>
-<img src="https://skillicons.dev/icons?i=git,docker,aws,vercel,postman,idea&perline=6" alt="Tools" />
-
+<img src="./assets/skills.svg" alt="Tech stack: Java, Python, TypeScript, JavaScript, Spring Boot, FastAPI, React, React Native, Tailwind CSS, MySQL, PostgreSQL, Docker, AWS, Git" width="100%" />
 </div>
-
-<sub>Also: Spring Security · JWT · React Native · Framer Motion · Maven · Linux</sub>
 
 ---
 
@@ -80,10 +63,7 @@ My core focus is backend engineering, full-stack development, and building robus
 
 *Honours final-year project that keeps project knowledge organised, searchable and fresh, with a retrieval-assisted AI assistant.*
 
-![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square)
-![Duration](https://img.shields.io/badge/Aug_2026_–_Dec_2026-58A6FF?style=flat-square)
-![Team](https://img.shields.io/badge/Team-4_members-8957E5?style=flat-square)
-![Backend Tests](https://img.shields.io/badge/Backend_tests-26_passing-2EA44F?style=flat-square)
+**Status:** ✅ Completed &nbsp;|&nbsp; **Duration:** Aug 2026 – Dec 2026 &nbsp;|&nbsp; **Team:** 4 members &nbsp;|&nbsp; **Backend tests:** 26 passing
 
 | Feature | Implementation |
 |---|---|
@@ -97,7 +77,7 @@ My core focus is backend engineering, full-stack development, and building robus
 
 **Stack:** `React` `TypeScript` `Vite` `Spring Boot` `PostgreSQL` `Docker` `AWS EC2/RDS` `Vercel`
 
-[![View Repository](https://img.shields.io/badge/View_Repository-PRISM-181717?style=for-the-badge&logo=github)](https://github.com/Shravan21105/Automated-Project-Knowledge-Management-System)
+👉 [**View the PRISM repository**](https://github.com/Shravan21105/Automated-Project-Knowledge-Management-System)
 
 ---
 
@@ -105,12 +85,7 @@ My core focus is backend engineering, full-stack development, and building robus
 
 *End-to-end MRI brain tumor classification with visual explanations and reliability audits.*
 
-![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square)
-![Duration](https://img.shields.io/badge/Jul_2026_–_Dec_2026-58A6FF?style=flat-square)
-![Accuracy](https://img.shields.io/badge/VGG16_accuracy-94.87%25-F2711C?style=flat-square)
-![Macro F1](https://img.shields.io/badge/Macro_F1-94.76%25-F2711C?style=flat-square)
-![Inference](https://img.shields.io/badge/Inference-<220_ms_on_CPU-8957E5?style=flat-square)
-![Paper](https://img.shields.io/badge/Conference_paper-Submitted-FFA116?style=flat-square)
+**Status:** ✅ Completed &nbsp;|&nbsp; **Duration:** Jul 2026 – Dec 2026 &nbsp;|&nbsp; **VGG16:** 94.87% accuracy, 94.76% macro F1 &nbsp;|&nbsp; **Paper:** submitted
 
 | Feature | Implementation |
 |---|---|
@@ -121,7 +96,7 @@ My core focus is backend engineering, full-stack development, and building robus
 
 **Stack:** `React 19` `TypeScript` `Vite` `Tailwind CSS` `FastAPI` `PostgreSQL` `Docker` `PyTorch`
 
-[![View Repository](https://img.shields.io/badge/View_Repository-NeuroXAI-181717?style=for-the-badge&logo=github)](https://github.com/Shravan21105/Brain-Tumor-Detection-XAI)
+👉 [**View the NeuroXAI repository**](https://github.com/Shravan21105/Brain-Tumor-Detection-XAI)
 
 ---
 
@@ -129,7 +104,7 @@ My core focus is backend engineering, full-stack development, and building robus
 
 *AI-powered fitness ecosystem built using Spring Boot and React Native.*
 
-![Status](https://img.shields.io/badge/Status-In_development-F2711C?style=flat-square)
+**Status:** 🚧 Currently under active development
 
 | Feature | Implementation |
 |---|---|
@@ -146,7 +121,7 @@ My core focus is backend engineering, full-stack development, and building robus
 
 *Production-ready restaurant workflow and food ordering platform.*
 
-![Status](https://img.shields.io/badge/Status-Active-2EA44F?style=flat-square)
+**Status:** ✅ Active Project
 
 | Feature | Implementation |
 |---|---|
@@ -163,7 +138,7 @@ My core focus is backend engineering, full-stack development, and building robus
 
 *Accessible frontend platform empowering specially-abled children.*
 
-![Status](https://img.shields.io/badge/Status-Live-2EA44F?style=flat-square)
+**Status:** ✅ Live
 
 | Feature | Implementation |
 |---|---|
@@ -174,7 +149,7 @@ My core focus is backend engineering, full-stack development, and building robus
 
 **Stack:** `React 19` `Vite` `Tailwind CSS` `React Router` `Framer Motion` `Stripe` `EmailJS` `ResponsiveVoice`
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Umeed-8957E5?style=for-the-badge&logo=vercel&logoColor=white)](https://umeed-gamma.vercel.app/)
+👉 [**Open the live demo**](https://umeed-gamma.vercel.app/)
 
 ---
 
@@ -205,21 +180,6 @@ My core focus is backend engineering, full-stack development, and building robus
 
 ---
 
-## 📊 GitHub Analytics
-
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Shravan21105&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shravan21105&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Shravan21105&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
-
-<br/><br/>
-
-*Building software that solves problems, teaches engineering principles, and helps me become a better developer.*
-
-<img src="./assets/footer.svg" alt="Footer" width="100%" />
-
+<img src="./assets/footer.svg" alt="Thanks for visiting. Let's build something great together." width="100%" />
 </div>
