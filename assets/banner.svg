@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Shravan Sadalgekar, Java Backend and Full Stack Developer">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1b2233"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#8957E5"/></linearGradient><radialGradient id="glow1" cx="0.15" cy="0.1" r="0.6"><stop offset="0" stop-color="#58A6FF" stop-opacity="0.35"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0.9" cy="0.95" r="0.6"><stop offset="0" stop-color="#8957E5" stop-opacity="0.40"/><stop offset="1" stop-color="#8957E5" stop-opacity="0"/></radialGradient></defs>
+<style>@keyframes cyc{0%{opacity:0;transform:translateY(8px)}3%{opacity:1;transform:translateY(0)}22.0%{opacity:1;transform:translateY(0)}25.0%{opacity:0;transform:translateY(-6px)}100%{opacity:0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.r0{opacity:0;animation:cyc 12s linear infinite;animation-delay:0s}.r1{opacity:0;animation:cyc 12s linear infinite;animation-delay:3s}.r2{opacity:0;animation:cyc 12s linear infinite;animation-delay:6s}.r3{opacity:0;animation:cyc 12s linear infinite;animation-delay:9s}.o1{animation:float 6s ease-in-out infinite}.o2{animation:float 8s ease-in-out infinite reverse}</style>
+<rect width="1200" height="260" rx="14" fill="url(#bg)"/><rect width="1200" height="260" rx="14" fill="url(#glow1)"/><rect width="1200" height="260" rx="14" fill="url(#glow2)"/>
+<circle class="o1" cx="110" cy="190" r="46" fill="none" stroke="#58A6FF" stroke-opacity="0.35" stroke-width="2"/>
+<circle class="o2" cx="1090" cy="70" r="34" fill="none" stroke="#8957E5" stroke-opacity="0.5" stroke-width="2"/>
+<rect class="o2" x="1010" y="170" width="46" height="46" rx="10" fill="none" stroke="#58A6FF" stroke-opacity="0.3" stroke-width="2" transform="rotate(18 1033 193)"/>
+<text x="600" y="108" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Shravan Sadalgekar</text>
+<rect x="480" y="124" width="240" height="4" rx="2" fill="url(#acc)"/>
+<text class="r0" x="600" y="168" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#58A6FF">Java Backend Developer</text><text class="r1" x="600" y="168" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#58A6FF">Full Stack Developer</text><text class="r2" x="600" y="168" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#58A6FF">Spring Boot  •  React  •  TypeScript</text><text class="r3" x="600" y="168" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#58A6FF">Building secure, scalable web apps</text>
+<text x="600" y="228" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">B.Tech CSE  •  Nagpur, India  •  Open to full-stack and backend roles</text>
+</svg>
